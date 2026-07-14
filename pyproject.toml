@@ -1,0 +1,21 @@
+[project]
+name = "northsea-sst"
+version = "0.1.0"
+description = "Seasonal sea-surface-temperature charts for the Dutch North Sea coast (OSTIA, OISST, RWS)"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "numpy",
+    "pandas",
+    "xarray",
+    "netcdf4",          # xarray engine for the OISST .nc files
+    "matplotlib",
+    "cartopy",          # basemaps, Natural Earth features
+    "pyproj",           # RD (EPSG:28992) reprojection
+    "shapely",          # coastal / inland-water geometry
+    "copernicusmarine", # CMEMS OSTIA (free account: `copernicusmarine login`)
+    "rws-ddlpy",        # Rijkswaterstaat DDL (import name: ddlpy)
+]
+
+[tool.uv]
+package = false

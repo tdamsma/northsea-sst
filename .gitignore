@@ -1,0 +1,16 @@
+# Python / env
+.venv/
+__pycache__/
+*.pyc
+
+# OS / scratch
+.DS_Store
+tmp/
+
+# Large regenerable download caches (rebuilt by the download scripts).
+# The reduced daily-mean CSVs in data/ ARE tracked; the raw grids/stations are not.
+data/raw/
+data/rws/
+
+# Copernicus credentials, if ever written into the project
+.copernicusmarine/
